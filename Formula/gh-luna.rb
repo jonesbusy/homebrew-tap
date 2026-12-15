@@ -1,22 +1,22 @@
-# Generated with JReleaser 1.27.0 at 2026-12-14T20:07:27.632010831Z
+# Generated with JReleaser 1.27.0 at 2026-12-15T16:11:38.966128497Z
 
 class GhLuna < Formula
   desc "A read-only terminal UI for GitHub pull requests and issues"
   homepage "https://github.com/jonesbusy/gh-luna"
-  version "0.0.2"
+  version "0.0.3"
   license "MIT"
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/jonesbusy/gh-luna/releases/download/0.0.2/gh-luna-0.0.2-linux-aarch_64.zip"
-    sha256 "556edc773034c50bb10045c795c3568703a1c1a84736140a7466862d17c552aa"
+    url "https://github.com/jonesbusy/gh-luna/releases/download/0.0.3/gh-luna-0.0.3-linux-aarch_64.zip"
+    sha256 "d634de0289b501f395f255eb27e6f63bafea3ccedb3bad65cbe3ce957796d8d7"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/jonesbusy/gh-luna/releases/download/0.0.2/gh-luna-0.0.2-linux-x86_64.zip"
-    sha256 "20ae3560b4563a8be5ca21a0cf6fa6b13217f9446e5083f0a0e2674b261c0a96"
+    url "https://github.com/jonesbusy/gh-luna/releases/download/0.0.3/gh-luna-0.0.3-linux-x86_64.zip"
+    sha256 "12476918f7d36f51345727311f3bacda1df198189dc2059cfd83bd52f399398b"
   end
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/jonesbusy/gh-luna/releases/download/0.0.2/gh-luna-0.0.2-osx-aarch_64.zip"
-    sha256 "db1b6f8685611c434977f3ab55d29a29a048db740fbf3171ef1dfe235b20861d"
+    url "https://github.com/jonesbusy/gh-luna/releases/download/0.0.3/gh-luna-0.0.3-osx-aarch_64.zip"
+    sha256 "372deb306a8f832d6462cd283fda4f9c8d7c17cc9600e02e6900c317eb164f56"
   end
 
 
@@ -27,6 +27,6 @@ class GhLuna < Formula
 
   test do
     output = shell_output("#{bin}/gh-luna --version")
-    assert_match "0.0.2", output
+    assert_match "0.0.3", output
   end
 end
